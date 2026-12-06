@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-dpop-proof-claims",
+  "version": "1.0.0",
+  "description": "Validates RFC 9449 OAuth 2.0 DPoP proof `htm`, `htu`, `iat`, and `jti` claims.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
